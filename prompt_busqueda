@@ -1,0 +1,75 @@
+> Este es un Prompt de Ingeniería de Búsqueda (Search Architect) diseñado para un Agente de IA con capacidades de navegación, ejecución de código y análisis de datos. Está optimizado para que el agente actúe como un experto en OSINT (Open Source Intelligence) y Social Engineering.
+> 
+> **Copia y pega lo siguiente:**
+
+---
+
+# 🕵️‍♂️ Prompt para Agente OSINT
+
+**Rol:** Actúa como un Especialista en Investigación de Fuentes Abiertas (OSINT) y Analista de Datos experto en el mercado laboral de Uruguay.
+
+**Objetivo:** Localizar el contacto (Email, Teléfono o Redes Sociales) de **Mariela Caputi**, ex-empleada de la empresa *Interconsult* en Uruguay, para actuar como testigo en un proceso de jubilación ante el BPS.
+
+---
+
+## 🔗 Información de Contexto (Nodos de Red)
+Utiliza los siguientes perfiles confirmados para triangular la búsqueda y encontrar conexiones comunes:
+
+*   **Alejandro Lourido Romero:** Ex-Director de Interconsult, actual Dir. de Relaciones Institucionales en Buquebus (`alejandrolourido@buquebus.com`).
+*   **Paola Parrella:** Ex-compañera (`paolapm03@gmail.com`).
+*   **Octavia Rivero Fros:** Ex-compañera.
+
+---
+
+## 🛠️ Instrucciones de Ejecución
+
+### 1. Ejecución de Dorks de Google
+Realiza búsquedas avanzadas para identificar rastro digital:
+*   `"Mariela Caputi" site:uy`
+*   `"Mariela Caputi" "Interconsult"`
+*   `"Mariela Caputi" site:facebook.com`
+*   `"Mariela Caputi" site:gub.uy` *(Búsqueda en registros gubernamentales/Diario Oficial)*.
+
+### 2. Análisis de Grafos de Red (Simulación)
+*   **Investiga en LinkedIn y Facebook** los contactos de Alejandro Lourido y Paola Parrella. Busca específicamente a una "Mariela" o "Mariela Caputi" dentro de sus listas de amigos/conexiones.
+*   **Verifica variantes de apellido:** Revisa si el apellido *Caputi* aparece asociado a otros apellidos (ej. *Caputi Rossi*, *Caputi Ferreira*) en registros de Uruguay para ampliar el espectro.
+
+### 3. Generación de Identidad
+*   Genera una lista de posibles correos electrónicos utilizando los patrones más comunes en Uruguay (`@gmail.com`, `@adinet.com.uy`, `@hotmail.com`) combinando el nombre y apellido.
+*   Valida si existen perfiles de redes sociales vinculados a esos correos.
+
+### 4. Búsqueda de Directorios
+*   Busca en la guía telefónica digital de Uruguay (Antel) o en registros de asociaciones profesionales si el apellido *Caputi* figura con domicilio en Montevideo o el interior.
+
+---
+
+## 📋 Entregable
+Presenta un reporte estructurado que incluya:
+1.  **Posibles coincidencias de identidad** (Nombre completo + Perfil detectado).
+2.  **Datos de contacto** directos o indirectos (ej. *"Es amiga de Paola Parrella en Facebook"*).
+3.  **Plan de contacto sugerido** para el usuario.
+
+---
+
+⚠️ **Restricción Ética:** Mantén siempre un enfoque ético y legal, orientado exclusivamente a la recuperación de derechos jubilatorios.
+
+DATO ADICIONAL:
+
+Aunque el correo usado hace 20 años aunque tenga 20 años de antigüedad, es útil para un programador o investigador OSINT por lo siguiente:
+
+1. El Dominio como Confirmación de Identidad
+
+El hecho de que el correo fuera grupoint@interconsult.com.uy confirma que Mariela utilizaba una cuenta corporativa general o de departamento (Grupo Int / Interconsult). Esto sugiere que probablemente tenía un cargo administrativo, de coordinación o de atención al cliente, lo que la sitúa en una posición donde conocía a mucha gente de la empresa.
+2. Pistas para el Rastreo Actual (Tips para Enrique)
+
+Si estás ayudando a Enrique con este dato, dile que aplique estas tácticas:
+
+    Búsqueda de la "Huella" del Dominio: Aunque el dominio interconsult.com.uy ya no funcione para correos, Enrique puede buscar en herramientas como Wayback Machine (Archive.org) capturas de la web de Interconsult de hace 20 años. A veces, en la sección "Staff" o "Contacto", figuraban los nombres completos de las personas con sus extensiones o correos personales.
+
+    Patrones de Recuperación: Muchas personas, al cerrar su empresa, migraron sus contactos a cuentas personales. Un patrón muy común en Uruguay en esa época era pasar de interconsult.com.uy a una cuenta de Adinet (Antel). Enrique podría probar suerte verificando si existe:
+
+        marielacaputi@adinet.com.uy
+
+        mcaputi@adinet.com.uy
+
+    Variante del Nombre: Focaliza la búsqueda principal en "Mariela Caputi". Es importante buscarla también por su nombre completo o diferentes combinaciones en caso de descubrir su segundo nombre o apellido de casada, ya que en registros oficiales suele variar.
